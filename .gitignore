@@ -1,0 +1,10 @@
+# frontend
+webbanhang-frontend/node_modules/
+
+# backend (Spring Boot)
+webbanhang/target/
+
+# chung
+.env
+*.log
+.DS_Store
