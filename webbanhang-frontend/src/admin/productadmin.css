@@ -1,0 +1,73 @@
+.form_product {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    align-items: center;
+    padding: 15px;
+    width: 95%;
+    margin-bottom: 20px;
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    background: #fff;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    font-family: Arial;
+}
+
+.form_product input,
+.form_product select,
+.form_product textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    outline: none;
+    font-size: 14px;
+    transition: 0.2s;
+    min-width: 160px;
+}
+
+.form_product input:focus,
+.form_product select:focus,
+.form_product textarea:focus {
+    border-color: #f6674a;
+    box-shadow: 0 0 4px rgba(246, 103, 74, 0.4);
+}
+
+.form_product textarea {
+    min-width: 250px;
+    min-height: 80px;
+    resize: none;
+}
+
+.form_product button {
+    padding: 10px 18px;
+    border: none;
+    border-radius: 6px;
+    background: #f6674a;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.form_product button:hover {
+    background: #d94f36;
+}
+
+thead {
+    background-color: #f6674a;
+    color: white;
+}
+
+table {
+    border-collapse: collapse;
+    border: 1px solid #eee;
+    border-radius: 10px;
+    overflow: hidden;
+    width: 100%;
+}
+
+th, td {
+    padding: 10px;
+    text-align: center;
+    border-bottom: 1px solid #eee;
+}

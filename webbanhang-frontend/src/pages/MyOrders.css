@@ -1,0 +1,124 @@
+.myorders-container {
+    width: 90%;
+    max-width: 900px;
+    margin: 30px auto;
+    font-family: Arial;
+}
+
+.myorders-container h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.order-card {
+    border: 1px solid #e0e0e0;
+    padding: 20px 20px;
+    margin: 12px 0;
+    border-radius: 10px;
+    background: #fff;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    transition: 0.2s;
+}
+
+.order-card:hover {
+    transform: translateY(-2px);
+}
+
+.order-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 15px;
+}
+
+.status {
+    padding: 5px 12px;
+    border-radius: 20px;
+    color: white;
+    font-size: 13px;
+    text-transform: capitalize;
+}
+
+.status.pending { background: #6c757d; }
+.status.confirmed { background: #007bff; }
+.status.shipping { background: #fd7e14; }
+.status.completed { background: #28a745; }
+.status.cancelled { background: #dc3545; }
+
+.btn-view {
+    margin-top: 12px;
+    padding: 8px 14px;
+    background: #007bff;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-view:hover {
+    background: #0056b3;
+}
+
+.modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.modal-content {
+    background: white;
+    width: 100%;
+    max-width: 800px;
+    padding: 55px 25px;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+    animation: fadeIn 0.2s ease-in-out;
+}
+
+.product-item {
+    border-bottom: 1px solid #eee;
+    padding: 8px 0;
+    font-size: 14px;
+}
+
+.total {
+    color: red;
+    margin-top: 10px;
+    font-size: 18px;
+}
+
+.btn-close {
+    margin-top: 15px;
+    padding: 10px 16px;
+    background: #dc3545;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    width: 100%;
+}
+
+.btn-close:hover {
+    background: #b52a37;
+}
+
+/* ===== ANIMATION ===== */
+@keyframes fadeIn {
+    from {
+        transform: scale(0.95);
+        opacity: 0;
+    }
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}

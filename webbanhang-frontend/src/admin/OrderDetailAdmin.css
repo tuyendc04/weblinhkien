@@ -1,0 +1,29 @@
+.status-buttons button {
+    margin-right: 10px;
+    padding: 8px 15px;
+    border: none;
+    cursor: pointer;
+    background: #ccc;
+    color: black;
+    border-radius: 5px;
+}
+
+.status-buttons button.active {
+    color: white;
+}
+
+.status-buttons button:nth-child(1).active {
+    background: gray;
+}
+
+.status-buttons button:nth-child(2).active {
+    background: blue;
+}
+
+.status-buttons button:nth-child(3).active {
+    background: green;
+}
+
+.status-buttons button:nth-child(4).active {
+    background: red;
+}

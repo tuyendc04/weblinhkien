@@ -1,0 +1,19 @@
+.Footer {
+  background: #000000;
+  text-align: center;
+  padding: 15px 0;
+  color: white;
+  margin-top: auto;
+  width: 100%;
+}
+
+.Footer p {
+  margin: 0;
+  font-size: 14px;
+  opacity: 0.85;
+  transition: 0.2s;
+}
+
+.Footer p:hover {
+  opacity: 1;
+}
