@@ -92,24 +92,24 @@ public class OrderController {
     public List<OrderDetail> getDetails(@PathVariable int orderId) {
         return detailRepo.findByOrderId(orderId);
     }
+
     //Cập nhật trạng thái
     @PutMapping("/status/{id}")
     public Order updateStatus(@PathVariable int id, @RequestBody Map<String, String> data) {
-
         Order order = orderRepo.findById(id).orElse(null);
-
         if (order != null) {
             order.setStatus(data.get("status"));
             return orderRepo.save(order);
         }
         return null;
     }
+
     @GetMapping("/single/{id}")
     public Order getOne(@PathVariable int id) {
         return orderRepo.findById(id).orElse(null);
     }
 
-    //Thêm API lấy đơn theo user (cho user xem đơn của mình)
+    //lấy đơn theo user (cho user xem đơn của mình)
     @GetMapping("/user/{userId}")
     public List<Order> getByUser(@PathVariable int userId) {
         return orderRepo.findByUserId(userId);

@@ -21,14 +21,17 @@ public class ProductController {
     public List<Product> getAllProducts() {
         return productRepository.findAll();
     }
+
     @GetMapping("/{id}")
     public Product getById(@PathVariable int id) {
         return productRepository.findById(id).orElse(null);
     }
+
     @GetMapping("/category/{id}")
     public List<Product> getByCategory(@PathVariable int id) {
         return productRepository.findByCategoryId(id);
     }
+
     //  Thêm sản phẩm
     @PostMapping
     public Product add(@RequestBody Product product) {

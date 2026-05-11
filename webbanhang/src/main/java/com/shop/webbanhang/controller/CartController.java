@@ -19,7 +19,7 @@ public class CartController {
         this.cartRepo = cartRepo;
         this.productRepo = productRepo;
     }
-    // 1. Lấy giỏ hàng theo user
+    // Lấy giỏ hàng theo user
     @GetMapping("/{userId}")
     public List<Map<String, Object>> getCart(@PathVariable int userId) {
         List<Cart> carts = cartRepo.findByUserId(userId);
@@ -36,7 +36,6 @@ public class CartController {
                 product.put("name", p.getName());
                 product.put("price", p.getPrice());
                 product.put("image", p.getImage());
-
                 item.put("product", product);
             }
             result.add(item);
@@ -44,7 +43,7 @@ public class CartController {
         return result;
     }
 
-    // 2. Thêm vào giỏ
+    //  Thêm vào giỏ
     @PostMapping
     public Cart addToCart(@RequestBody Cart cart) {
         Cart existing = cartRepo.findByUserIdAndProductId(
@@ -58,7 +57,7 @@ public class CartController {
 
         return cartRepo.save(cart);
     }
-    // 3. Cập nhật số lượng
+    // Cập nhật số lượng
     @PutMapping("/{id}")
     public Cart updateQuantity(@PathVariable int id, @RequestBody Cart cart) {
 

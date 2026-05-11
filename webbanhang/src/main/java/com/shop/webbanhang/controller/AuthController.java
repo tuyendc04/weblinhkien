@@ -32,7 +32,6 @@ public class AuthController {
             user.setUsername(data.get("username"));
             user.setPassword(data.get("password"));
             user.setRole("USER");
-
             user = userRepo.save(user);
 
             //PROFILE

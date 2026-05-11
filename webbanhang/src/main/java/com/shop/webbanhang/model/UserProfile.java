@@ -27,8 +27,6 @@ public class UserProfile {
     @Temporal(TemporalType.DATE)
     private Date birthDate;
 
-    // ===== GETTER SETTER =====
-
     public Integer getId() {
         return id;
     }

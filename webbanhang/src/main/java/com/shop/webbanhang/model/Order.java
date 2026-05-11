@@ -10,11 +10,8 @@ public class Order {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private int id;
-
     private int userId;
-
     private String orderCode;
-
     private String fullName;
     private String phone;
     private String address;
@@ -22,7 +19,6 @@ public class Order {
     private double total;
     private String status;
     private Timestamp createdAt;
-
 
     public int getId() {
         return id;
