@@ -32,18 +32,20 @@ function Footer() {
                 <div className="footer-column">
                     <h3>Cửa hàng</h3>
                     <div className="line"></div>
-                    <p>Hình ảnh </p>
+                    <a href="https://philong.com.vn/media/news/1001_0quattannhietmaytinh.JPG"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    > <p>Hình ảnh</p> </a>
                 </div>
 
                 <div className="footer-column">
                     <div className="footer-column">
-                        <h3>Bản đồ</h3>
-                        <div className="line"></div>
+                        <h3>Địa chỉ</h3>
                         <iframe
                             title="Google Map"
                             src="https://www.google.com/maps?q=Đại+học+Công+Nghiệp+Hà+Nội&output=embed"
                             width="100%"
-                            height="220"
+                            height="250"
                             style={{ border: 0, borderRadius: "10px" }}
                             allowFullScreen=""
                             loading="lazy"

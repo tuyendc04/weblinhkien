@@ -51,7 +51,7 @@ function ProductDetail() {
         <p className="price">{product.price} VND</p>
 
         <button onClick={() => addToCart(product)}>
-          Thêm vào giỏ
+          Mua ngay
         </button>
       </div>
     </div>

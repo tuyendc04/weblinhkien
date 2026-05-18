@@ -1,5 +1,5 @@
 import "./App.css";
-
+import bgImage from "./assets/nen.jpg";
 import Header from "./components/header";
 import Footer from "./components/footer";
 import ChatBox from "./components/ChatBox";
@@ -41,7 +41,12 @@ function Layout() {
   const isAdmin = location.pathname.startsWith("/admin");
 
   return (
-    <div className="container">
+    <div className="container" style={{
+    backgroundImage: `url(${bgImage})`,
+    backgroundSize: "cover",
+    backgroundPosition: "center",
+    backgroundRepeat: "no-repeat"
+  }}>
 
       {/* Ẩn Header nếu là admin */}
       {!isAdmin && <Header />}
